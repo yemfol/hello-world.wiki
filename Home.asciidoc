@@ -1,6 +1,6 @@
 SUGGESTED, EASY-TO-LEARN PROGRAMMING WEBSITES.
 
-https://github.com/yemfol/hello-world/ 5933a66
+https://github.com/yemfol/hello-world/5933a66
 
 (1)  https://www.w3schools.com/
 
