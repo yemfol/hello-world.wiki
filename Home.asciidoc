@@ -1,11 +1,12 @@
 SUGGESTED, EASY-TO-LEARN PROGRAMMING WEBSITES.
 
 https://github.com/yemfol/hello-world/projects
-(1)  https://www.w3schools.com/
 
-(2)  https://www.quackit.com/
 
-(3)  https://www.pluralsight.com/
+https://www.w3schools.com/
+
+https://www.quackit.com/
+  https://www.pluralsight.com/
 
 GREETINGS!
 
