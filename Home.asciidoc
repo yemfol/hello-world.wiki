@@ -1,0 +1,15 @@
+SUGGESTED, EASY-TO-LEARN PROGRAMMING WEBSITES.
+
+(1)  https://www.w3schools.com/
+
+(2)  https://www.quackit.com/
+
+(3)  https://www.pluralsight.com/
+
+GREETINGS!
+
+Welcome to the hello-world wiki!
+
+Listed above are some of the (easy-to-learn) programming language (reference websites) that I think everyone would find useful. 
+
+I will continue to update the list as soon as I come across such websites while browsing.
